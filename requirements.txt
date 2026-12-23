@@ -1,0 +1,6 @@
+"""
+Tea Kadai Analytics - mazha vandha bajji sales eruma?
+
+Install:  pip install streamlit pandas numpy plotly
+Run:      streamlit run tea_kadai_dashboard.py
+"""
